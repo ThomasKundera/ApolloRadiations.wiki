@@ -15,5 +15,6 @@
 
 
    * Cas particulier des neutrons
+   * Note: d'après https://www.textconverter.io/fr/speech-time/ on est déjà à 6 mn. Que fait-on?
 
 1. Toto
