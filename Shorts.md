@@ -6,8 +6,10 @@
    * Ces rayons sont de différents types, lorsqu'ils ont été découverts on ignorait leur nature et ils ont été nommés dans l'ordre de l'alphabet grec: α, β et γ. D'autres rayonnements ionisants existent aussi, nous allons décrire ceux-ci dans l'ordre alphabétique et présenter quelques autres qui sont important dans le domaine spatial.
    * Les noyaux radioactifs émettent essentiellement des  rayons α, β et γ, et c’est là qu'ils ont d'abord étés observés.
    * Il ne faut pas confondre radioactivité et les rayonnements ionisants: la radioactivité est la propriété de certains noyaux à émettre des rayons ionisants lors de leur désintégration, mais il existe des sources ionisantes non radioactives.
+   * L'énergie d'une particule est généralement ce qui créé les dommages. L'unité utilisée n'est généralement pas le joule mais l'électron-volt, c'est à dire l'énergie cinétique d'un électron accéléré par un potentiel de 1 volt. Elle vaut 1.6×10⁻¹⁹J, c'est bien entendu minuscule, même pour ces petites particules. On parlera ainsi plus couramment en keV, MeV et GeV, voire TeV, mais là on arrive vraiment dans des particules très énergétiques, produites dans les plus puissants accélérateurs (mais qu'on trouve aussi en petite quantité dans les rayonnement cosmique que nous verrons ensuite).
    * Les rayons α sont des noyaux d'hélium lancés à grande vitesse. Ils peuvent être produits par la désintégration de noyaux radioactifs, mais aussi présent dans le rayonnement solaire, par exemple.
-   * L'énergie d'une particule alpha est ce qui créé les dommages. Un ion d'hélium au repos ou très faible vitesse n'aura aucun effet, mais plus il se déplace vite 
+   * L'énergie d'une particule alpha est ce qui créé les dommages. Un ion d'hélium au repos ou très faible vitesse n'aura aucun effet, mais plus il a d'énergie cinétique, plus il peut faire de dégâts.
+
 
    * Cas particulier des neutrons
 
