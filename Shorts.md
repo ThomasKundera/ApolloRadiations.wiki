@@ -1,4 +1,11 @@
-# Introduction
+# Présentation
+
+Des shorts (environ 5mn) dont chacun aborde point du sujet. Idéalement la série devrait converger vers la solution complète, en pratique déjà un galop d'essai, on verra après.
+
+
+
+# La nature des rayonnements ionisants
+
 1. Que sont les rayonnements ionisants?
    * Des rayons (on va revoir ce que c'est ensuite) capable d'arracher au moins un électron à un atome de sorte à former des ions.
    * C'est important parce que cela endommage la matière, compromet le bon fonctionnement des circuits électroniques et altère les tissus vivants.
