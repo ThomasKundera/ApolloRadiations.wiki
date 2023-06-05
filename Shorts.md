@@ -4,12 +4,27 @@ Des shorts (environ 5mn) dont chacun aborde point du sujet. Idéalement la séri
 
 
 # La nature des rayonnements ionisants
+{ouverture: des images rapides Kelly Smith en particulier 5s max}
 
-## Propriétés et dangers des rayonnements ionisants
+## Propriétés et dangers des rayonnements ionisants dans le cadre des voyages spatiaux
+
+Cette série de vidéo entend donner des informations simples (sans être simplistes), claires et pas trop fausses sur l'irradiation et ses effets dans le domaine de l'exploration spatiale.
+
+Première partie "La nature des rayonnements ionisants".
+
+
 
 Les rayonnements ionisants sont définis par leur capacité à ioniser la matière c’est à dire à arracher des électrons aux atomes et molécules en produisant d'un coté des ions et de l'autre des électrons libres.
+
+
+
+
 Nous verrons dans de prochaines vidéos leur nature et comment ils sont produits.
 
+
+
+
+# Brouillons
 
 1. Que sont les rayonnements ionisants?
    * Des rayons (on va revoir ce que c'est ensuite) capable d'arracher au moins un électron à un atome de sorte à former des ions.
